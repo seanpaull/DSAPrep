@@ -1,0 +1,3 @@
+function hasNearbyDuplicate(arr, k) {
+    
+}
