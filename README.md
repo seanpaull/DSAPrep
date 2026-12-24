@@ -2,20 +2,11 @@
 
 Data structures and algorithms practice in JavaScript.
 
-## Getting started
+## Overview
 
-You'll need [Node.js](https://nodejs.org/) and Git.
+This repo is where I learn data structures and algorithms, both to prepare for potential interviews and to strengthen my foundations.
 
-```bash
-git clone https://github.com/seanpaull/DSAPrep.git
-cd DSAPrep
-```
-
-Run any solution directly with Node:
-
-```bash
-node path/to/file.js
-```
+I also use Claude AI alongside it. Claude works from the contents of this repo to help me review systematically and keep the topics I've learned fresh.
 
 ## Topics
 
